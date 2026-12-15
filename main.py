@@ -2,7 +2,7 @@ import os
 from flask import Flask, request, jsonify, send_from_directory
 import google.generativeai as genai
 
-app = Flask(_name_, static_folder='static')
+app = Flask(__name__, static_folder='static')
 
 # Gemini AI Configuration
 api_key = os.environ.get("GEMINI_API_KEY")
